@@ -1,0 +1,18 @@
+{
+  "name": "Derby World Forever 2 – Dinamik yarışlar, yıkım ve heyecan dolu derby | Zoliravencia",
+  "short_name": "Derby World Forever 2 – Di",
+"description": "Derby World Forever 2, geniş galaksi haritaları, keşfedilecek gizemli gezegenler ve efsanevi filo savaşlarıyla dolu gelişmiş bir mobil strateji deneyimi sunar. Kendi filonu kur, yıldız sistemlerini fethet ve uzayın derinliklerinde yeni sırlar keşfet.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "tr",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
